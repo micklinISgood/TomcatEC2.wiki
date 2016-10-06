@@ -21,4 +21,5 @@
 
 ###7. To start/stop an Amazon EC2 instance by id
 `aws ec2 start-instances --instance-ids <value>`
+
 `aws ec2 stop-instances --instance-ids <value>`
