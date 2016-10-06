@@ -18,3 +18,7 @@
 `$ ssh -i mini1.pem ec2-user@xxxxxx.us-west-2.compute.amazonaws.com`
 
 ###6. You will see welcome message of this instance. Then, you can do anything to this machine. Be nice. :) 
+
+###7. To start/stop an Amazon EC2 instance by id
+`aws ec2 start-instances --instance-ids <value>`
+`aws ec2 stop-instances --instance-ids <value>`
