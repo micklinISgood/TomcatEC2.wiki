@@ -9,13 +9,16 @@
 `$ aws ec2 authorize-security-group-ingress --group-id sg-xxxxxx --protocol tcp --port 22 --cidr 0.0.0.0/0`
 
 ###3. Run instance with specifying the AMI and spec.
-`$ aws ec2 run-instances --image-id ami-7172b611 --count 1 --instance-type t2.micro --key-name miniHw1 --security-group-ids sg-xxxxx `
+`$ aws ec2 run-instances --image-id ami-7172b611 --count 1 --instance-type t2.micro --key-name mickaws --security-group-ids sg-fe872287 `
+
+
 
 ###4. You will get a json response here. Copy the value of "InstanceId" field and query its status.
 `$ aws ec2 describe-instances --filters "Name=instance-id,Values=i-xxxxx"`
 
 ###5. You will get a json response about this instance by id. Copy the value of "PublicDnsName" field. Change directory to your .pem location and ssh your ec2 with the "PublicDnsName".
 `$ ssh -i mini1.pem ec2-user@xxxxxx.us-west-2.compute.amazonaws.com`
+
 
 ###6. You will see welcome message of this instance. Then, you can do anything to this machine. Be nice. :) 
 
