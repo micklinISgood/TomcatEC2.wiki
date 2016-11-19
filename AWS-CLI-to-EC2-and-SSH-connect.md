@@ -23,6 +23,7 @@
 ###6. You will see welcome message of this instance. Then, you can do anything to this machine. Be nice. :) 
 
 ###7. To start/stop an Amazon EC2 instance by id
+` aws ec2 describe-instances`
 `aws ec2 start-instances --instance-ids <value>`
 
 `aws ec2 stop-instances --instance-ids <value>`
